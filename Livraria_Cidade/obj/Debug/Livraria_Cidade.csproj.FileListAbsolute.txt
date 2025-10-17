@@ -1,0 +1,5 @@
+C:\Users\Windows 10\Downloads\ProjetoLivros-main\ProjetoLivros-main\Livraria_Cidade\obj\Debug\Livraria_Cidade.csproj.AssemblyReference.cache
+C:\Users\Windows 10\Downloads\ProjetoLivros-main\ProjetoLivros-main\Livraria_Cidade\obj\Debug\Livraria_Cidade.Pedido.resources
+C:\Users\Windows 10\Downloads\ProjetoLivros-main\ProjetoLivros-main\Livraria_Cidade\obj\Debug\Livraria_Cidade.Properties.Resources.resources
+C:\Users\Windows 10\Downloads\ProjetoLivros-main\ProjetoLivros-main\Livraria_Cidade\obj\Debug\Livraria_Cidade.csproj.GenerateResource.cache
+C:\Users\Windows 10\Downloads\ProjetoLivros-main\ProjetoLivros-main\Livraria_Cidade\obj\Debug\Livraria_Cidade.csproj.CoreCompileInputs.cache
